@@ -32,7 +32,7 @@ including:
 ## Setup and running
 1. Clone the repo and build it (`make`)
 2. Open the built ROM in two mGBA windows
-3. Run the host script in one window and the client script in the other
+3. Run the host script (host.lua) in one window and the client (client.lua) script in the other
 
 ## Status
 Works between two computers on the same local network. Support for
